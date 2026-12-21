@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "contestgirl_listing_only",
-  "updatedAt": "2026-12-21T02:32:39.695Z",
+  "updatedAt": "2026-12-21T02:48:12.519Z",
   "excludedIds": [
     "discovery-01cfb41b94c685b05fe0fafb",
     "discovery-038050c550273b6272d06141",
@@ -64,7 +64,6 @@
     "discovery-8d74ea858ae8a7f22a6c1b1e",
     "discovery-8eb571e2a7c75427648bdb5d",
     "discovery-93e000132503a398e1a0ea67",
-    "discovery-94d3c37e91266224b4b9f572",
     "discovery-955cbca9d4c6cc2b4d6fb141",
     "discovery-9b99c0cb5b4576606eb7d8fe",
     "discovery-9c2242d343ac4ac5d1c46806",
@@ -120,7 +119,7 @@
   ],
   "excludedCounts": {
     "social": 8,
-    "missingDirectEntry": 106
+    "missingDirectEntry": 105
   },
   "contests": [
     {
@@ -852,6 +851,32 @@
       "listedExcludedStates": [],
       "listedRestrictionsPresent": true,
       "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown.",
+      "rulesLinkStatus": "not_located",
+      "linkResolutionStatus": "entry_only"
+    },
+    {
+      "id": "discovery-94d3c37e91266224b4b9f572",
+      "title": "Snap Into The Holidays Sweepstakes",
+      "sponsor": "Snap Finance",
+      "url": "https://www.snapfinance.com/sweepstakes",
+      "entryUrl": "https://www.snapfinance.com/sweepstakes",
+      "rulesUrl": null,
+      "endDate": "2026-12-31T23:59:59-06:00",
+      "deadlinePrecision": "date",
+      "frequency": "once",
+      "category": "gift card",
+      "prizeValueUSD": 500,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": true,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 18,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": true,
+      "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18.",
       "rulesLinkStatus": "not_located",
       "linkResolutionStatus": "entry_only"
     },
