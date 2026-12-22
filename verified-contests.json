@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "verified_multisource_v1",
-  "updatedAt": "2026-12-22T16:36:48.665507+00:00",
+  "updatedAt": "2026-12-22T20:54:57.384454+00:00",
   "excludedIds": [
     "aroostook-winter-weekend-2026",
     "audio-advice-retro-duo-2026",
@@ -73,7 +73,6 @@
     "discovery-7d08f41141e6287bbead9f08",
     "discovery-7d8e09a71623dde6828c646b",
     "discovery-7e4a7a66d71d5a7fa568a847",
-    "discovery-80596fcb7225ebc9821ef368",
     "discovery-814a419081f20ff02f543c4d",
     "discovery-814ee8cef0cbe7631a9f18db",
     "discovery-829a7762db307670d371e3af",
@@ -169,7 +168,7 @@
     "thrilljoy-post-malone-2026"
   ],
   "excludedCounts": {
-    "notFormConfirmedOrInactive": 164
+    "notFormConfirmedOrInactive": 163
   },
   "contests": [
     {
@@ -613,6 +612,36 @@
       "notes": "Source: Infinite Sweeps. Matching public entry form observed; submission not tested. Sponsor page states US/DC 18+, no purchase or review required; form asks pregnancy/birth-related questions and requires email verification. Review personal eligibility before entering.",
       "rulesLinkStatus": "not_located",
       "linkResolutionStatus": "entry_only"
+    },
+    {
+      "id": "discovery-80596fcb7225ebc9821ef368",
+      "title": "Starcraft Boat Giveaway (Email entry)",
+      "sponsor": "Used Brand",
+      "url": "https://goodasused.com/pages/giveaway",
+      "entryUrl": "https://goodasused.com/pages/giveaway",
+      "rulesUrl": "https://goodasused.com/pages/boat-giveaway-rules",
+      "endDate": "2026-12-31T23:59:00-05:00",
+      "deadlinePrecision": "time",
+      "frequency": "unknown",
+      "category": "vehicle",
+      "prizeValueUSD": 20000,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": false,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 18,
+      "listedExcludedStates": [
+        "FL",
+        "NY",
+        "RI"
+      ],
+      "listedRestrictionsPresent": true,
+      "notes": "EMAIL ENTRY — Free manual email entry. Open the official instructions; no web form. Follow the sponsor's directions yourself. Unlimited individual entries; follow the official entry conditions.",
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "email_entry"
     }
   ]
 }
