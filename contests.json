@@ -657,9 +657,9 @@
       "id": "discovery-f6d49b91e2544ca41f51ee48",
       "title": "12-Days Of Giveaways",
       "sponsor": "ViewSonic",
-      "url": "https://gleam.io/giveaways/k5OWe",
-      "entryUrl": "https://gleam.io/giveaways/k5OWe",
-      "rulesUrl": null,
+      "url": "https://www.viewsonic.com/us/holiday-countdown-sweepstakes",
+      "entryUrl": "https://www.viewsonic.com/us/holiday-countdown-sweepstakes",
+      "rulesUrl": "https://www.viewsonic.com/us/holiday-countdown-sweepstakes-legal",
       "endDate": "2026-12-25T23:59:59-06:00",
       "deadlinePrecision": "date",
       "frequency": "once",
@@ -676,8 +676,8 @@
       "listedExcludedStates": [],
       "listedRestrictionsPresent": false,
       "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown.",
-      "rulesLinkStatus": "not_located",
-      "linkResolutionStatus": "entry_only"
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "links_found"
     },
     {
       "id": "discovery-f91c24426635c9224c1325e0",
