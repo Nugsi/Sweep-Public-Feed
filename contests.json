@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "contestgirl_listing_only",
-  "updatedAt": "2026-12-21T21:09:35+00:00",
+  "updatedAt": "2026-12-22T02:55:15.283000+00:00",
   "excludedIds": [
     "discovery-01cfb41b94c685b05fe0fafb",
     "discovery-038050c550273b6272d06141",
@@ -19,7 +19,6 @@
     "discovery-1fa6eb2ef0a95d4658dac654",
     "discovery-21a54ba1af4237f48625bd94",
     "discovery-24369e2578b27abece1ec15a",
-    "discovery-25724372660108e6ec8402e0",
     "discovery-26b2f0d664d79b959b85172b",
     "discovery-290d080ee1763d66b243fddf",
     "discovery-291ca478b59c25d782cad31d",
@@ -122,7 +121,7 @@
   ],
   "excludedCounts": {
     "social": 8,
-    "missingDirectEntry": 108
+    "missingDirectEntry": 107
   },
   "contests": [
     {
@@ -1348,6 +1347,32 @@
       "listedExcludedStates": [],
       "listedRestrictionsPresent": true,
       "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 21.",
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "links_found"
+    },
+    {
+      "id": "discovery-25724372660108e6ec8402e0",
+      "title": "12 Days Of Culver's Sweepstakes",
+      "sponsor": "Culver's",
+      "url": "https://www.culvers.com/12-days-sweepstakes",
+      "entryUrl": "https://www.culvers.com/12-days-sweepstakes",
+      "rulesUrl": "https://culvers.com/12-days-sweepstakes/official-rules",
+      "endDate": "2026-12-23T23:59:59-06:00",
+      "deadlinePrecision": "date",
+      "frequency": "daily",
+      "category": "other",
+      "prizeValueUSD": null,
+      "oklahomaEligible": null,
+      "doubleCheck": true,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": true,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 18,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": true,
+      "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18.",
       "rulesLinkStatus": "linked_not_read",
       "linkResolutionStatus": "links_found"
     },
