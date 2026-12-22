@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "contestgirl_listing_only",
-  "updatedAt": "2026-12-22T05:13:07.483Z",
+  "updatedAt": "2026-12-22T15:45:07.432920+00:00",
   "excludedIds": [
     "discovery-01cfb41b94c685b05fe0fafb",
     "discovery-038050c550273b6272d06141",
@@ -121,7 +121,6 @@
     "discovery-f23239e683f9163c323f523b",
     "discovery-f3ecb80b31bbdf96e0f01c9c",
     "discovery-f4914192ce324e22563606a6",
-    "discovery-f79dfbd2a952b27846f7c953",
     "discovery-f8a8db342080e868a3a88fe8",
     "discovery-f8dbe62e3f5a6d723bf2ae1d",
     "discovery-fc9b9433b1d2b23fd8cf7fbf",
@@ -129,7 +128,7 @@
   ],
   "excludedCounts": {
     "social": 9,
-    "missingDirectEntry": 114
+    "missingDirectEntry": 113
   },
   "contests": [
     {
@@ -1598,6 +1597,32 @@
       ],
       "listedRestrictionsPresent": true,
       "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18. Listed exclusions: AK, HI.",
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "links_found"
+    },
+    {
+      "id": "discovery-f79dfbd2a952b27846f7c953",
+      "title": "Great British Book Giveaway",
+      "sponsor": "Anglotopia.net",
+      "url": "https://anglotopia.net/anglophilia/anglophile-alert/great-british-book-giveaway-win-25-books/",
+      "entryUrl": "https://anglotopia.net/anglophilia/anglophile-alert/great-british-book-giveaway-win-25-books/",
+      "rulesUrl": "https://anglotopia.net/anglophilia/anglophile-alert/great-british-book-giveaway-win-25-books/",
+      "endDate": "2027-02-15T23:59:59-06:00",
+      "deadlinePrecision": "date",
+      "frequency": "once",
+      "category": "other",
+      "prizeValueUSD": 700,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": true,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 18,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": true,
+      "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18.",
       "rulesLinkStatus": "linked_not_read",
       "linkResolutionStatus": "links_found"
     }
