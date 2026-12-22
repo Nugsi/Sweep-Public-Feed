@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "contestgirl_listing_only",
-  "updatedAt": "2026-12-22T02:55:15.283000+00:00",
+  "updatedAt": "2026-12-22T03:02:28.566Z",
   "excludedIds": [
     "discovery-01cfb41b94c685b05fe0fafb",
     "discovery-038050c550273b6272d06141",
@@ -30,6 +30,7 @@
     "discovery-409ae050a7e613c7d4391cbb",
     "discovery-41a58e8e1cb82cc88cfd5bc6",
     "discovery-42e39588ee67f403362a2ed3",
+    "discovery-43cd8373ddc5dd8782192e5f",
     "discovery-49872f014a6312edd00bcfe9",
     "discovery-4a50af14c5f1fe314833c2a8",
     "discovery-4c0c388d4cc83c280f68ca86",
@@ -41,6 +42,7 @@
     "discovery-6242a4536945cc2fc497767a",
     "discovery-64db2cde2fc9050b3639f394",
     "discovery-676c3dd464a3c2bf213ad14d",
+    "discovery-696156a973ea035760d018e4",
     "discovery-6a412eaa7e1dc2287c299024",
     "discovery-6cd07381d991895ab254c7e6",
     "discovery-6ea949fb49add018f314a4e4",
@@ -55,6 +57,7 @@
     "discovery-7e4a7a66d71d5a7fa568a847",
     "discovery-80596fcb7225ebc9821ef368",
     "discovery-814a419081f20ff02f543c4d",
+    "discovery-814ee8cef0cbe7631a9f18db",
     "discovery-829a7762db307670d371e3af",
     "discovery-88171295e4480a94057abe03",
     "discovery-897885808fb0073298a1b937",
@@ -120,8 +123,8 @@
     "discovery-fd152d2e0adf0216acd9df76"
   ],
   "excludedCounts": {
-    "social": 8,
-    "missingDirectEntry": 107
+    "social": 9,
+    "missingDirectEntry": 109
   },
   "contests": [
     {
@@ -1432,32 +1435,6 @@
       "linkResolutionStatus": "links_found"
     },
     {
-      "id": "discovery-43cd8373ddc5dd8782192e5f",
-      "title": "Strike King Prize Package Giveaway",
-      "sponsor": "Wired 2 Fish",
-      "url": "https://www.wired2fish.com/giveaways/win-this-strike-king-prize-package-from-wired2fish",
-      "entryUrl": "https://www.wired2fish.com/giveaways/win-this-strike-king-prize-package-from-wired2fish",
-      "rulesUrl": null,
-      "endDate": "2026-12-21T23:59:59-06:00",
-      "deadlinePrecision": "date",
-      "frequency": "daily",
-      "category": "other",
-      "prizeValueUSD": null,
-      "oklahomaEligible": true,
-      "doubleCheck": false,
-      "reviewPolicyVersion": 2,
-      "reviewReasons": [],
-      "verifiedAt": null,
-      "sourceReported": true,
-      "listingFactsCaptured": true,
-      "listedMinimumAge": null,
-      "listedExcludedStates": [],
-      "listedRestrictionsPresent": true,
-      "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown.",
-      "rulesLinkStatus": "not_located",
-      "linkResolutionStatus": "entry_only"
-    },
-    {
       "id": "discovery-8ba65d98ea6272781af40223",
       "title": "Super Bowl LXI Sweepstakes",
       "sponsor": "Best Buy",
@@ -1617,32 +1594,6 @@
       "linkResolutionStatus": "entry_only"
     },
     {
-      "id": "discovery-696156a973ea035760d018e4",
-      "title": "E-Bike Giveaway",
-      "sponsor": "Amped Riders",
-      "url": "https://ampedridersusa.com/pages/giveaway",
-      "entryUrl": "https://ampedridersusa.com/pages/giveaway",
-      "rulesUrl": "https://ampedridersusa.com/pages/giveaway-rules",
-      "endDate": "2026-12-23T23:59:59-06:00",
-      "deadlinePrecision": "date",
-      "frequency": "daily",
-      "category": "other",
-      "prizeValueUSD": 2749,
-      "oklahomaEligible": true,
-      "doubleCheck": false,
-      "reviewPolicyVersion": 2,
-      "reviewReasons": [],
-      "verifiedAt": null,
-      "sourceReported": true,
-      "listingFactsCaptured": true,
-      "listedMinimumAge": 18,
-      "listedExcludedStates": [],
-      "listedRestrictionsPresent": true,
-      "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18.",
-      "rulesLinkStatus": "linked_not_read",
-      "linkResolutionStatus": "links_found"
-    },
-    {
       "id": "discovery-728d4ef7c5998e66a67c74e9",
       "title": "Dallas Cowboys Perks Sweepstakes",
       "sponsor": "American Airlines",
@@ -1772,32 +1723,6 @@
       ],
       "listedRestrictionsPresent": true,
       "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18. Listed exclusions: AK, HI.",
-      "rulesLinkStatus": "linked_not_read",
-      "linkResolutionStatus": "links_found"
-    },
-    {
-      "id": "discovery-814ee8cef0cbe7631a9f18db",
-      "title": "10 Doors Of December Giveaway",
-      "sponsor": "Monica & Andy",
-      "url": "https://monicaandandy.com/pages/10-doors-of-december",
-      "entryUrl": "https://monicaandandy.com/pages/10-doors-of-december",
-      "rulesUrl": "https://monicaandandy.com/pages/10-doors-of-december",
-      "endDate": "2026-12-21T23:59:59-06:00",
-      "deadlinePrecision": "date",
-      "frequency": "once",
-      "category": "gift card",
-      "prizeValueUSD": 500,
-      "oklahomaEligible": true,
-      "doubleCheck": false,
-      "reviewPolicyVersion": 2,
-      "reviewReasons": [],
-      "verifiedAt": null,
-      "sourceReported": true,
-      "listingFactsCaptured": true,
-      "listedMinimumAge": null,
-      "listedExcludedStates": [],
-      "listedRestrictionsPresent": true,
-      "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown.",
       "rulesLinkStatus": "linked_not_read",
       "linkResolutionStatus": "links_found"
     }
