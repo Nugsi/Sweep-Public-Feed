@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "verified_multisource_v1",
-  "updatedAt": "2026-12-22T22:02:41.313209+00:00",
+  "updatedAt": "2026-12-22T22:40:27.674344+00:00",
   "excludedIds": [
     "aroostook-winter-weekend-2026",
     "audio-advice-retro-duo-2026",
@@ -151,7 +151,6 @@
     "discovery-f23239e683f9163c323f523b",
     "discovery-f3ecb80b31bbdf96e0f01c9c",
     "discovery-f4914192ce324e22563606a6",
-    "discovery-f6d49b91e2544ca41f51ee48",
     "discovery-f8a8db342080e868a3a88fe8",
     "discovery-f8dbe62e3f5a6d723bf2ae1d",
     "discovery-f91c24426635c9224c1325e0",
@@ -169,7 +168,7 @@
     "thrilljoy-post-malone-2026"
   ],
   "excludedCounts": {
-    "notFormConfirmedOrInactive": 164
+    "notFormConfirmedOrInactive": 163
   },
   "contests": [
     {
@@ -351,6 +350,32 @@
       "listedExcludedStates": [],
       "listedRestrictionsPresent": false,
       "notes": "Matching public entry form observed; submission not tested. Previously reviewed public campaign listing.",
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "links_found"
+    },
+    {
+      "id": "discovery-f6d49b91e2544ca41f51ee48",
+      "title": "12-Days Of Giveaways",
+      "sponsor": "ViewSonic",
+      "url": "https://www.viewsonic.com/us/holiday-countdown-sweepstakes",
+      "entryUrl": "https://www.viewsonic.com/us/holiday-countdown-sweepstakes",
+      "rulesUrl": "https://www.viewsonic.com/us/holiday-countdown-sweepstakes-legal",
+      "endDate": "2026-12-25T23:59:59-06:00",
+      "deadlinePrecision": "date",
+      "frequency": "once",
+      "category": "electronics",
+      "prizeValueUSD": null,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": true,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": null,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": false,
+      "notes": "Matching public entry form observed; submission not tested. ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown.",
       "rulesLinkStatus": "linked_not_read",
       "linkResolutionStatus": "links_found"
     },
