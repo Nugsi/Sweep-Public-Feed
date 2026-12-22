@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "contestgirl_listing_only",
-  "updatedAt": "2026-12-22T15:45:07.432920+00:00",
+  "updatedAt": "2026-12-22T21:10:20+00:00",
   "excludedIds": [
     "discovery-01cfb41b94c685b05fe0fafb",
     "discovery-038050c550273b6272d06141",
@@ -47,6 +47,7 @@
     "discovery-696156a973ea035760d018e4",
     "discovery-6a412eaa7e1dc2287c299024",
     "discovery-6cd07381d991895ab254c7e6",
+    "discovery-6d211bc58bf0ac3bc1d71414",
     "discovery-6ea949fb49add018f314a4e4",
     "discovery-6ef3beac94c680de6d41bd9b",
     "discovery-71b7f2b1fe0e9ed5860b9ea0",
@@ -115,6 +116,7 @@
     "discovery-ee93ae932f01aa02848022d8",
     "discovery-eec55131b744b9f47041a885",
     "discovery-ef1f5e6a003e5e9f4984023e",
+    "discovery-eff0f6d76db0da7487fab6c8",
     "discovery-f0018d14f094c0632613d846",
     "discovery-f04000240cbd139842337679",
     "discovery-f1b886294bedd32833e08876",
@@ -128,7 +130,7 @@
   ],
   "excludedCounts": {
     "social": 9,
-    "missingDirectEntry": 113
+    "missingDirectEntry": 115
   },
   "contests": [
     {
