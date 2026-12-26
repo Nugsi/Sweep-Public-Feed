@@ -83,7 +83,6 @@
     "discovery-a7dd6aba5e3b0fdba8f96b5e",
     "discovery-abe93ddb1084812284398913",
     "discovery-b05e6c60b80e3c75e10e2e72",
-    "discovery-b19926edd14b157bdc9ff3b8",
     "discovery-b1b690a68cdb6b50684ea0f8",
     "discovery-b6ab7f58d4c4f83a7625c954",
     "discovery-b872a5b375c529ab0e878f4b",
@@ -132,7 +131,7 @@
   ],
   "excludedCounts": {
     "social": 10,
-    "missingDirectEntry": 116
+    "missingDirectEntry": 115
   },
   "contests": [
     {
@@ -1124,6 +1123,32 @@
       "listedExcludedStates": [],
       "listedRestrictionsPresent": true,
       "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18.",
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "links_found"
+    },
+    {
+      "id": "discovery-b19926edd14b157bdc9ff3b8",
+      "title": "Sip & Send Holiday Sweepstakes",
+      "sponsor": "Buzzballz",
+      "url": "https://www.buzzballzholiday.com/",
+      "entryUrl": "https://www.buzzballzholiday.com/",
+      "rulesUrl": "https://www.mdmgames.com/MDMAdmin/RulesPolicies/buzzballzholiday_OfficialRules.html",
+      "endDate": "2027-01-01T23:59:59-06:00",
+      "deadlinePrecision": "date",
+      "frequency": "once",
+      "category": "other",
+      "prizeValueUSD": 1000,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": true,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 21,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": true,
+      "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 21.",
       "rulesLinkStatus": "linked_not_read",
       "linkResolutionStatus": "links_found"
     },

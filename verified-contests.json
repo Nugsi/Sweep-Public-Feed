@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "verified_multisource_v1",
-  "updatedAt": "2026-12-26T15:30:22.743491+00:00",
+  "updatedAt": "2026-12-26T15:33:48.813650+00:00",
   "excludedIds": [
     "aroostook-winter-weekend-2026",
     "audio-advice-retro-duo-2026",
@@ -21,7 +21,6 @@
     "discovery-1239df57ef47923bee33d8ea",
     "discovery-137e0f85d4c6166a94d7ddad",
     "discovery-153bafcc38f49f94d3be92e3",
-    "discovery-1677087d9eb1c8d9c218bce9",
     "discovery-1b266f479349f1c84f282ac3",
     "discovery-1e1da0fe28fc4aa724e6c9e6",
     "discovery-1e27ecc64485bb1187303b7f",
@@ -102,7 +101,6 @@
     "discovery-abe93ddb1084812284398913",
     "discovery-acf6ec36f3e1fdf27339d00a",
     "discovery-b05e6c60b80e3c75e10e2e72",
-    "discovery-b19926edd14b157bdc9ff3b8",
     "discovery-b1b690a68cdb6b50684ea0f8",
     "discovery-b6ab7f58d4c4f83a7625c954",
     "discovery-b872a5b375c529ab0e878f4b",
@@ -176,7 +174,7 @@
     "thrilljoy-post-malone-2026"
   ],
   "excludedCounts": {
-    "notFormConfirmedOrInactive": 171
+    "notFormConfirmedOrInactive": 169
   },
   "contests": [
     {
@@ -388,6 +386,32 @@
       "linkResolutionStatus": "links_found"
     },
     {
+      "id": "discovery-b19926edd14b157bdc9ff3b8",
+      "title": "Sip & Send Holiday Sweepstakes",
+      "sponsor": "Buzzballz",
+      "url": "https://www.buzzballzholiday.com/",
+      "entryUrl": "https://www.buzzballzholiday.com/",
+      "rulesUrl": "https://www.mdmgames.com/MDMAdmin/RulesPolicies/buzzballzholiday_OfficialRules.html",
+      "endDate": "2027-01-01T23:59:59-06:00",
+      "deadlinePrecision": "date",
+      "frequency": "once",
+      "category": "other",
+      "prizeValueUSD": 1000,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": true,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 21,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": true,
+      "notes": "Matching public entry form observed; submission not tested. ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 21.",
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "links_found"
+    },
+    {
       "id": "discovery-7a2b7da8de9d320f2856ee93",
       "title": "WomenFinal Four Giveaway",
       "sponsor": "NCAA",
@@ -570,6 +594,32 @@
       ],
       "listedRestrictionsPresent": true,
       "notes": "EMAIL ENTRY — Free manual email entry. Open the official instructions; no web form. Follow the sponsor's directions yourself. Unlimited individual entries; follow the official entry conditions.",
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "email_entry"
+    },
+    {
+      "id": "discovery-1677087d9eb1c8d9c218bce9",
+      "title": "Stargazing Escape Sweepstakes (Email entry)",
+      "sponsor": "Kosmos Resort",
+      "url": "https://www.kosmosresort.com/giveaway-rules",
+      "entryUrl": "https://www.kosmosresort.com/giveaway-rules",
+      "rulesUrl": "https://www.kosmosresort.com/giveaway-rules",
+      "endDate": "2027-02-28T23:59:00-07:00",
+      "deadlinePrecision": "time",
+      "frequency": "once",
+      "category": "trip",
+      "prizeValueUSD": 500,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": false,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 21,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": true,
+      "notes": "EMAIL ENTRY — Free manual email entry. Open the official instructions; no web form. Follow the sponsor's directions yourself.",
       "rulesLinkStatus": "linked_not_read",
       "linkResolutionStatus": "email_entry"
     }
