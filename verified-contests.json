@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "verified_multisource_v1",
-  "updatedAt": "2026-12-26T15:24:58.686413+00:00",
+  "updatedAt": "2026-12-26T15:30:22.743491+00:00",
   "excludedIds": [
     "aroostook-winter-weekend-2026",
     "audio-advice-retro-duo-2026",
@@ -38,7 +38,6 @@
     "discovery-305e24a077fa0d3c831b94b8",
     "discovery-3468a31e19a405971df5f6ba",
     "discovery-3fa171dc715958b634fedf82",
-    "discovery-409ae050a7e613c7d4391cbb",
     "discovery-41a58e8e1cb82cc88cfd5bc6",
     "discovery-42e39588ee67f403362a2ed3",
     "discovery-43cd8373ddc5dd8782192e5f",
@@ -177,7 +176,7 @@
     "thrilljoy-post-malone-2026"
   ],
   "excludedCounts": {
-    "notFormConfirmedOrInactive": 172
+    "notFormConfirmedOrInactive": 171
   },
   "contests": [
     {
@@ -411,6 +410,32 @@
       "listedExcludedStates": [],
       "listedRestrictionsPresent": true,
       "notes": "Matching public entry form observed; submission not tested. ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18.",
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "links_found"
+    },
+    {
+      "id": "discovery-409ae050a7e613c7d4391cbb",
+      "title": "Holiday Heist Instant Win Sweepstakes",
+      "sponsor": "19 Crimes",
+      "url": "https://www.sweeppromo.com/fbsweeps/sweeps/19CrimesHolidayHeistInstantWinPromotion",
+      "entryUrl": "https://www.sweeppromo.com/fbsweeps/sweeps/19CrimesHolidayHeistInstantWinPromotion",
+      "rulesUrl": "https://www.sweeppromo.com/fbsweeps/pages/19CrimesHolidayHeistInstantWinPromotion/rules",
+      "endDate": "2026-12-31T23:59:59-06:00",
+      "deadlinePrecision": "date",
+      "frequency": "instant",
+      "category": "other",
+      "prizeValueUSD": 200,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": true,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 21,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": true,
+      "notes": "Matching public entry form observed; submission not tested. ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 21.",
       "rulesLinkStatus": "linked_not_read",
       "linkResolutionStatus": "links_found"
     },
