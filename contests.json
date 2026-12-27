@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "contestgirl_listing_only",
-  "updatedAt": "2026-12-27T00:46:32.422234+00:00",
+  "updatedAt": "2026-12-27T15:05:08.406720+00:00",
   "excludedIds": [
     "discovery-01cfb41b94c685b05fe0fafb",
     "discovery-038050c550273b6272d06141",
@@ -89,7 +89,6 @@
     "discovery-a7dd6aba5e3b0fdba8f96b5e",
     "discovery-abe93ddb1084812284398913",
     "discovery-b05e6c60b80e3c75e10e2e72",
-    "discovery-b15480c68327632db7d7017f",
     "discovery-b1b690a68cdb6b50684ea0f8",
     "discovery-b6ab7f58d4c4f83a7625c954",
     "discovery-b872a5b375c529ab0e878f4b",
@@ -140,7 +139,7 @@
   ],
   "excludedCounts": {
     "social": 11,
-    "missingDirectEntry": 123
+    "missingDirectEntry": 122
   },
   "contests": [
     {
@@ -1767,6 +1766,32 @@
       "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18.",
       "rulesLinkStatus": "linked_not_read",
       "linkResolutionStatus": "links_found"
+    },
+    {
+      "id": "discovery-b15480c68327632db7d7017f",
+      "title": "Fishman Wireless Rig Sweepstakes",
+      "sponsor": "Acoustic Guitar Magazine",
+      "url": "https://acousticguitar.com/2-chances-to-win-a-fishman-wireless-rig-loudbox-performer-amp-airlock-wireless-gt/",
+      "entryUrl": "https://acousticguitar.com/2-chances-to-win-a-fishman-wireless-rig-loudbox-performer-amp-airlock-wireless-gt/",
+      "rulesUrl": null,
+      "endDate": "2026-12-31T23:59:59-06:00",
+      "deadlinePrecision": "date",
+      "frequency": "once",
+      "category": "other",
+      "prizeValueUSD": 1319,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": true,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 18,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": true,
+      "notes": "ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18.",
+      "rulesLinkStatus": "not_located",
+      "linkResolutionStatus": "entry_only"
     }
   ]
 }
