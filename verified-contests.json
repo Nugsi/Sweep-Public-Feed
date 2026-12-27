@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogMode": "verified_multisource_v1",
-  "updatedAt": "2026-12-27T00:43:56.851497+00:00",
+  "updatedAt": "2026-12-27T00:46:32.749815+00:00",
   "excludedIds": [
     "aroostook-winter-weekend-2026",
     "audio-advice-retro-duo-2026",
@@ -12,7 +12,6 @@
     "discovery-01cfb41b94c685b05fe0fafb",
     "discovery-038050c550273b6272d06141",
     "discovery-04f5f9e4cdb4fc376950415b",
-    "discovery-054c5cb8b06067c55979b89b",
     "discovery-05d7a2d77451db143c886011",
     "discovery-07b04293a506dac4b7ebfe48",
     "discovery-08d1f87ceafa0297e3f8f044",
@@ -184,7 +183,7 @@
     "thrilljoy-post-malone-2026"
   ],
   "excludedCounts": {
-    "notFormConfirmedOrInactive": 179
+    "notFormConfirmedOrInactive": 178
   },
   "contests": [
     {
@@ -522,6 +521,32 @@
       "listedExcludedStates": [],
       "listedRestrictionsPresent": true,
       "notes": "Matching public entry form observed; submission not tested. ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 18.",
+      "rulesLinkStatus": "linked_not_read",
+      "linkResolutionStatus": "links_found"
+    },
+    {
+      "id": "discovery-054c5cb8b06067c55979b89b",
+      "title": "Adventure Sweepstakes",
+      "sponsor": "Athletic Brewing Co",
+      "url": "https://athleticbrewing.com/pages/athletic-adventure-sweeps",
+      "entryUrl": "https://athleticbrewing.com/pages/athletic-adventure-sweeps",
+      "rulesUrl": "https://athleticbrewing.com/pages/athletic-january-sweeps-terms",
+      "endDate": "2027-01-31T23:59:59-06:00",
+      "deadlinePrecision": "date",
+      "frequency": "once",
+      "category": "trip",
+      "prizeValueUSD": 16232.94,
+      "oklahomaEligible": true,
+      "doubleCheck": false,
+      "reviewPolicyVersion": 2,
+      "reviewReasons": [],
+      "verifiedAt": null,
+      "sourceReported": true,
+      "listingFactsCaptured": true,
+      "listedMinimumAge": 21,
+      "listedExcludedStates": [],
+      "listedRestrictionsPresent": true,
+      "notes": "Matching public entry form observed; submission not tested. ContestGirl-reported listing, not independently verified. Listed date only; exact time unknown. Listed minimum age: 21.",
       "rulesLinkStatus": "linked_not_read",
       "linkResolutionStatus": "links_found"
     },
